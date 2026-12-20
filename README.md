@@ -114,4 +114,4 @@ bridgeClient.navigate('/system/users')
 
 ## 开源许可证
 
-本项目基于 [MIT 许可证](file:///data/data/com.termux/files/home/Project/ElementsPlus-Admin-Template/LICENSE) 开源。
+本项目基于 [MITNC-1.0 许可证](./LICENSE) 开源。
